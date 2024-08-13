@@ -22,3 +22,11 @@ event onload {
   frames = 0
 }
 ```
+
+A script that logs the mouse x and mouse y whenever the mouse moves
+
+```js
+event mouse onmove {
+  log(window.mouse.x,window.mouse.y)
+}
+```
