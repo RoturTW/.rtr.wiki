@@ -22,15 +22,26 @@ Render a text element.
 text(txt,size)
 ```
 
+Style Parameters
+```
+font             (string)
+weight           (number)
+```
+
 ## Styling any Ui component
 
 Using the style command, you can set any style parameter for elements
 ```
-style {
+style >rect {
   border_color = #fff
   border_weight = 5
   fill = true
+  // sets the style for all rectangles
 }
 
-rect(100,100,10)
+style :class {
+  // style a specific class
+}
+
+rect(100,100,10) :class
 ```
