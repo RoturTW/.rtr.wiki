@@ -31,7 +31,7 @@ weight           (number)
 ## Styling any Ui component
 
 Using the style command, you can set any style parameter for elements
-```
+```js
 style >rect {
   border_color = #fff
   border_weight = 5
