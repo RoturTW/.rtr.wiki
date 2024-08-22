@@ -39,6 +39,11 @@ style >rect {
   // sets the style for all rectangles
 }
 
+style >rect ?hover {
+  // sets the style for any rectangle that's being hovered
+  // ? uses a variable that will be checked when the element is rendered to see whether to use this styling too
+}
+
 style :class {
   // style a specific class
 }
