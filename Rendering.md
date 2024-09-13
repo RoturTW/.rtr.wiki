@@ -32,21 +32,21 @@ weight           (number)
 
 Using the style command, you can set any style parameter for elements
 ```js
-style (">rect") {
-  border_color = #fff
-  border_weight = 5
-  fill = true
-  // sets the style for all rectangles
+style (>rect) {
+  border_color = #fff;
+  border_weight = 5;
+  fill = true;
+  /* sets the style for all rectangles */
 }
 
-style (">rect ?hover") {
-  // sets the style for any rectangle that's being hovered
-  // ? uses a variable that will be checked when the element is rendered to see whether to use this styling too
+style (>rect ?hover) {
+  /* sets the style for any rectangle that's being hovered
+  ? uses a variable that will be checked when the element is rendered to see whether to use this styling too */
 }
 
-style (":class") {
-  // style a specific class
+style (:class) {
+  /* style a specific class */
 }
 
-rect(100,100,10):class
+class:rect(100,100,10);
 ```
