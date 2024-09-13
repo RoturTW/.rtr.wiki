@@ -44,9 +44,9 @@ style (>rect ?hover) {
   ? uses a variable that will be checked when the element is rendered to see whether to use this styling too */
 }
 
-style (:class) {
+style (class.) {
   /* style a specific class */
 }
 
-class:rect(100,100,10);
+class.rect(100,100,10);
 ```
