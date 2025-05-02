@@ -3,23 +3,23 @@ RTR works entirely off of events, allowing the language to be very efficient sin
 ## Event syntax
 
 ```js
-event [event] {
+event (event) {
   // code
 }
 ```
 
 Example code:
 ```js
-event update {
+event (update) {
    frames += 1
    log("this runs every frame")
 }
 
-event onload {
+event (onload) {
   frames = 0
 }
 
-event mouse onmove {
+event (mouse onmove) {
   event = window.mouse
   log(event.data.x, event.data.y)
 }
@@ -30,11 +30,8 @@ event mouse onmove {
 You can manually run an event using the syntax below:
 
 ```js
-call [event name]
+call(event_name)
 // this directly runs the event, by name, and waits until it stops executing
-
-call async [event name]
-// this runs the event in parallel without pausing the parent event
 ```
 
 ## Event List
